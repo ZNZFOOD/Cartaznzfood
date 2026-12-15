@@ -1207,6 +1207,7 @@
         const items = MENU_ITEMS.filter(i => i.category === cat);
         container.innerHTML = items.map(item => `
           <article class="item-card">
+          <img src="./${item.id}.png" alt="${item.name}" class="item-img" onerror="this.style.display='none'">
             <div class="item-header">
               <div>
                 <span class="item-tag ${item.isNew ? 'new-tag' : ''}">${item.tag}</span>
